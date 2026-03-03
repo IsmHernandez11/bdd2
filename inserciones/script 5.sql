@@ -1,0 +1,10 @@
+INSERT INTO registros_entrada VALUES (1,'2026-02-01','08:04');
+INSERT INTO registros_entrada VALUES (2,'2026-02-01','08:10');
+INSERT INTO registros_entrada VALUES (3,'2026-02-02','08:05');
+INSERT INTO registros_entrada VALUES (4,'2026-02-02','08:15');
+INSERT INTO registros_entrada VALUES (5,'2026-02-03','08:00');
+INSERT INTO registros_entrada VALUES (6,'2026-02-03','08:20');
+INSERT INTO registros_entrada VALUES (7,'2026-02-04','08:07');
+INSERT INTO registros_entrada VALUES (8,'2026-02-04','08:09');
+INSERT INTO registros_entrada VALUES (9,'2026-02-05','08:12');
+INSERT INTO registros_entrada VALUES (10,'2026-02-05','08:03');

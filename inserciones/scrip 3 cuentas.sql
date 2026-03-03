@@ -1,0 +1,10 @@
+INSERT INTO cuentas VALUES (1,'Ahorros',1000);
+INSERT INTO cuentas VALUES (2,'Corriente',500);
+INSERT INTO cuentas VALUES (3,'Ahorros',800);
+INSERT INTO cuentas VALUES (4,'Corriente',1200);
+INSERT INTO cuentas VALUES (5,'Ahorros',300);
+INSERT INTO cuentas VALUES (6,'Corriente',900);
+INSERT INTO cuentas VALUES (7,'Ahorros',450);
+INSERT INTO cuentas VALUES (8,'Corriente',600);
+INSERT INTO cuentas VALUES (9,'Ahorros',750);
+INSERT INTO cuentas VALUES (10,'Corriente',1100);

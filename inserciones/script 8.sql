@@ -1,0 +1,10 @@
+INSERT INTO transacciones VALUES (1,1,200,'C');
+INSERT INTO transacciones VALUES (2,2,150,'D');
+INSERT INTO transacciones VALUES (3,3,300,'C');
+INSERT INTO transacciones VALUES (4,4,100,'D');
+INSERT INTO transacciones VALUES (5,5,250,'C');
+INSERT INTO transacciones VALUES (6,6,400,'D');
+INSERT INTO transacciones VALUES (7,7,350,'C');
+INSERT INTO transacciones VALUES (8,8,180,'D');
+INSERT INTO transacciones VALUES (9,9,220,'C');
+INSERT INTO transacciones VALUES (10,10,500,'D');
